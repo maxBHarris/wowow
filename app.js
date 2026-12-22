@@ -5,7 +5,7 @@
     "Certified wow.",
     "Eyebrows: fully deployed.",
     "A classic of the genre.",
-    "Grandpa-approved (pending).",
+    "Poppop-approved (pending).",
     "Peak wow wow.",
     "Studied the master for years.",
     "Nailed it. Wow wow.",
