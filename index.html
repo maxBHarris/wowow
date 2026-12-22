@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WOW WOW · The Official Hall of Wows</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>😮</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lilita+One&family=Nunito:wght@500;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="kicker">The Official Hall of Fame of Grandpa's Highest Compliment</p>
+    <h1 class="title" aria-label="Wow Wow">
+      <span class="word"><span>W</span><span>O</span><span>W</span></span>
+      <span class="word"><span>W</span><span>O</span><span>W</span></span>
+    </h1>
+    <p class="sub">
+      When Grandpa is <em>truly</em> impressed, there is only one thing he says.<br />
+      We have been studying it for years. Here are our findings.
+    </p>
+
+    <div class="actions">
+      <button class="btn btn-big" id="marathon">▶ Play the Wow-a-thon</button>
+      <button class="btn" id="random">🎲 Random Wow</button>
+    </div>
+
+    <div class="counter">
+      Wows witnessed on this device: <strong id="wow-count">0</strong>
+    </div>
+  </header>
+
+  <main>
+    <section class="guide">
+      <h2>How to Wow Wow: A Field Guide</h2>
+      <ol>
+        <li><span>1</span>Witness something genuinely impressive.</li>
+        <li><span>2</span>Pause. Let it sink in.</li>
+        <li><span>3</span>Eyebrows up. Way up.</li>
+        <li><span>4</span>“Wow wow.” <small>(Never one wow. Never three.)</small></li>
+      </ol>
+    </section>
+
+    <h2 class="section-title">The Impressionists</h2>
+    <p class="section-sub">Tap anyone to watch their wow.</p>
+    <section id="grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer>
+    Made with love for Grandpa, who makes all of us go <strong>wow wow</strong>.
+  </footer>
+
+  <!-- Player -->
+  <div class="player" id="player" hidden>
+    <button class="player-close" id="player-close" aria-label="Close">✕</button>
+    <div class="player-stage">
+      <button class="player-nav" id="player-prev" aria-label="Previous">‹</button>
+      <div class="player-frame">
+        <video id="player-video" playsinline></video>
+        <div class="player-end" id="player-end" hidden>
+          <div class="end-title">WOW WOW!</div>
+          <p>That's everyone. Grandpa, you are very impressive.</p>
+          <button class="btn" id="player-again">↻ Watch again</button>
+        </div>
+      </div>
+      <button class="player-nav" id="player-next" aria-label="Next">›</button>
+    </div>
+    <div class="player-caption">
+      <div class="player-name" id="player-name"></div>
+      <div class="player-meta" id="player-meta"></div>
+    </div>
+  </div>
+
+  <script src="videos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

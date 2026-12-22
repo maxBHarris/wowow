@@ -1,0 +1,12 @@
+{
+  "name": "wowow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "videos": "node scripts/add-videos.mjs",
+    "start": "npx --yes serve -l 3000 ."
+  },
+  "devDependencies": {
+    "ffmpeg-static": "^5.2.0"
+  }
+}
